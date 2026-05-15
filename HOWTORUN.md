@@ -1,6 +1,4 @@
-python -m venv venv
-.\venv\Scripts\activate
+Setup:
 pip install requests yfinance
-
 run:
 gemini
